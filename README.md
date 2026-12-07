@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-us-equities)](https://m8ven.ai/mcp/apumiaaifund/apumia-us-equities?s=readme)
+
 # APUMIA US Equities Factor & Valuation Engine
 
 **Zero-dependency, zero-float quantitative factor screening and deterministic valuation engine for US equities.**
